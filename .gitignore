@@ -1,0 +1,89 @@
+# ===========================
+# SENSITIVE DATA - DO NOT COMMIT
+# ===========================
+
+# Environment variables (contain API keys, passwords)
+.env
+.env.local
+.env.*.local
+**/.env
+
+# Data folders containing PII (real names, call recordings, transcripts)
+AudioDownloads/
+FixedAudio/
+Transcripts/
+Analysis/
+
+# Excel files with real customer/prospect data
+*.xlsx
+*.xls
+~$*.xlsx
+
+# Audio/media files
+*.mp3
+*.wav
+*.m4a
+
+# Internal documents
+*.docx
+*.rtf
+
+# Perceptionist data files
+Perceptionist/PlayCallRecording
+Perceptionist/outcome_q1.xlsx
+Perceptionist/~$outcome_q1.xlsx
+
+# Old/deprecated folders
+wrong_stuff/
+src/
+src_new/
+knowledge/
+data/
+tests/
+
+# ===========================
+# STANDARD IGNORES
+# ===========================
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+venv/
+.venv/
+
+# Logs
+*.log
+corrupt_files.log
+
+# OS
+.DS_Store
+._*
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Helper docs (local reference only)
+PORTFOLIO_CARD.md
+CASE_STUDY.md
+GITHUB_READY_SUMMARY.md
+DEPLOYMENT_GUIDE.md
+STRUCTURE_OVERVIEW.md
+FINAL_STRUCTURE.md
+SECURITY_CHECKLIST.md
+CLEANUP_COMMANDS.txt
